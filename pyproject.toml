@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qnx-image-audit"
+version = "0.1.0"
+description = "Audit QNX 8.0 ELF artifacts and staging trees before packaging"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Rully Dwi Arta"}]
+keywords = ["qnx", "elf", "embedded", "release-gate", "sarif"]
+
+[project.scripts]
+qnx-image-audit = "qnx_image_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
