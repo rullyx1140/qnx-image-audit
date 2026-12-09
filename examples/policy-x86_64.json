@@ -1,0 +1,9 @@
+{
+  "arch": "x86_64",
+  "require_qnx_marker": true,
+  "require_qnx_command_line": true,
+  "require_resolved_dependencies": true,
+  "require_pie": false,
+  "require_full_relro": false,
+  "forbidden_needed": []
+}
